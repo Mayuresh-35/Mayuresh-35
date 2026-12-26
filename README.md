@@ -1,4 +1,7 @@
-## Hi there 👋
+# Hi, I'm Mayuresh 👋
+
+B.Tech CSE student at Parul University.
+Welcome to my GitHub profile.
 
 <!--
 **Mayuresh-35/Mayuresh-35** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
